@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM nginx:1.27.0
+FROM nginx:1.31.0
 
 ARG USER_NAME=nginx
 ENV TZ=Asia/Tokyo
